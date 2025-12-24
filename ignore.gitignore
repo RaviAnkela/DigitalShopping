@@ -1,0 +1,6 @@
+# Ignore logs
+*.log
+
+# Ignore temp files
+/temp/
+/cache/
